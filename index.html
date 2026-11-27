@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SP7 Industrial | Engenharia, Instalações e Manutenção Industrial em Lages - SC</title>
+  <meta name="description" content="SP7 Industrial (SPA Instalações Industriais Ltda.). Há mais de 9 anos entregando engenharia, montagem eletromecânica, tubulações, caldeiraria e manutenção industrial em Lages - SC e Sul do Brasil." />
+  <meta name="theme-color" content="#0F172A" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+</head>
+<body>
+  <!-- =========================================================
+       1. HEADER / NAVBAR FIXA
+  ========================================================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="brand" aria-label="SP7 Industrial - Página Inicial">
+        <span class="brand__icon" aria-hidden="true">
+          <i data-lucide="cog"></i>
+        </span>
+        <span class="brand__text">
+          <span class="brand__title">SP7</span>
+          <span class="brand__subtitle">INDUSTRIAL</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link">Início</a></li>
+          <li><a href="#servicos" class="nav__link">Serviços</a></li>
+          <li><a href="#diferenciais" class="nav__link">Diferenciais</a></li>
+          <li><a href="#obras" class="nav__link">Obras</a></li>
+          <li><a href="#contato" class="nav__link">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a
+          href="https://wa.me/5549999325450?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20t%C3%A9cnico%20com%20a%20SP7%20Industrial."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn--primary btn--sm"
+        >
+          <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.91-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.89-9.9 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+          </svg>
+          <span>Solicitar Cotação</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <i data-lucide="menu" class="menu-toggle__open"></i>
+          <i data-lucide="x" class="menu-toggle__close"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="container mobile-menu__inner">
+        <a href="#inicio" class="mobile-menu__link">Início</a>
+        <a href="#servicos" class="mobile-menu__link">Serviços</a>
+        <a href="#diferenciais" class="mobile-menu__link">Diferenciais</a>
+        <a href="#obras" class="mobile-menu__link">Obras</a>
+        <a href="#contato" class="mobile-menu__link">Contato</a>
+        <a
+          href="https://wa.me/5549999325450?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20t%C3%A9cnico%20com%20a%20SP7%20Industrial."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn--primary btn--full"
+        >
+          <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.91-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.89-9.9 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+          </svg>
+          <span>Solicitar Cotação via WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         2. HERO SECTION (IMPACTO B2B)
+    ========================================================== -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg" role="img" aria-label="Ambiente industrial de engenharia e soldagem metálica"></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="hero__grid-pattern" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <div class="hero__badge">
+          <span class="hero__badge-dot" aria-hidden="true"></span>
+          <span>Lages - SC &bull; Atendimento Industrial Especializado</span>
+        </div>
+
+        <h1 class="hero__title">
+          Engenharia, Instalações e Manutenção Industrial de <span>Alta Performance.</span>
+        </h1>
+
+        <p class="hero__subtitle">
+          Há mais de 9 anos entregando soluções seguras e eficientes em montagem eletromecânica, tubulações e manutenção preventiva e corretiva para indústrias de Lages e região.
+        </p>
+
+        <div class="hero__actions">
+          <a
+            href="https://wa.me/5549999325450?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20t%C3%A9cnico%20com%20a%20SP7%20Industrial."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--primary btn--lg"
+          >
+            <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.91-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.89-9.9 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+            </svg>
+            <span>Solicitar Orçamento Técnico</span>
+          </a>
+
+          <a href="#servicos" class="btn btn--outline-light btn--lg">
+            <span>Conhecer Serviços</span>
+            <i data-lucide="arrow-down-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Barra de Métricas / Autoridade -->
+      <div class="metrics-bar">
+        <div class="container metrics-bar__grid">
+          <div class="metric-item">
+            <div class="metric-item__icon">
+              <i data-lucide="award"></i>
+            </div>
+            <div>
+              <strong class="metric-item__value">+9 Anos de Mercado</strong>
+              <span class="metric-item__label">Atuação sólida desde 2017</span>
+            </div>
+          </div>
+
+          <div class="metric-item">
+            <div class="metric-item__icon">
+              <i data-lucide="shield-check"></i>
+            </div>
+            <div>
+              <strong class="metric-item__value">100% Conformidade com NRs</strong>
+              <span class="metric-item__label">NR-10, NR-12, NR-13 e NR-35</span>
+            </div>
+          </div>
+
+          <div class="metric-item">
+            <div class="metric-item__icon">
+              <i data-lucide="zap"></i>
+            </div>
+            <div>
+              <strong class="metric-item__value">Atendimento Ágil em Campo</strong>
+              <span class="metric-item__label">Serra Catarinense e Sul do Brasil</span>
+            </div>
+          </div>
+
+          <div class="metric-item">
+            <div class="metric-item__icon">
+              <i data-lucide="hard-hat"></i>
+            </div>
+            <div>
+              <strong class="metric-item__value">Equipe Técnica Qualificada</strong>
+              <span class="metric-item__label">Soldadores, mecânicos e engenheiros</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. SERVIÇOS ESPECIALIZADOS (GRID DE 6 CARDS TÉCNICOS)
+    ========================================================== -->
+    <section class="section section--light" id="servicos">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Portfólio Técnico</span>
+          <h2 class="section-title">Serviços Especializados para o Chão de Fábrica</h2>
+          <p class="section-desc">
+            Executamos projetos completos de engenharia, montagem e manutenção industrial com rigor técnico, rastreabilidade e foco total na continuidade operacional da sua planta.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Card 1 -->
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <div class="service-card__icon">
+                <i data-lucide="factory"></i>
+              </div>
+              <span class="service-card__num">01</span>
+            </div>
+            <h3 class="service-card__title">Instalações Industriais</h3>
+            <p class="service-card__desc">
+              Montagem completa de linhas de produção, posicionamento de máquinas pesadas, ampliação de plantas e estruturas fabris sob medida.
+            </p>
+            <a
+              href="https://wa.me/5549999325450?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20t%C3%A9cnico%20para%20Instala%C3%A7%C3%B5es%20Industriais%20com%20a%20SP7%20Industrial."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="service-card__cta"
+            >
+              <span>Cotar este serviço</span>
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <div class="service-card__icon">
+                <i data-lucide="wrench"></i>
+              </div>
+              <span class="service-card__num">02</span>
+            </div>
+            <h3 class="service-card__title">Manutenção Preventiva e Corretiva</h3>
+            <p class="service-card__desc">
+              Planos de manutenção programada, paradas de fábrica e atendimento emergencial ágil para reduzir drasticamente o tempo de máquina parada.
+            </p>
+            <a
+              href="https://wa.me/5549999325450?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20t%C3%A9cnico%20para%20Manuten%C3%A7%C3%A3o%20Preventiva%20e%20Corretiva%20com%20a%20SP7%20Industrial."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="service-card__cta"
+            >
+              <span>Cotar este serviço</span>
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <div class="service-card__icon">
+                <i data-lucide="gauge"></i>
+              </div>
+              <span class="service-card__num">03</span>
+            </div>
+            <h3 class="service-card__title">Tubulações Industriais</h3>
+            <p class="service-card__desc">
+              Fabricação e montagem de redes de vapor, ar comprimido, água gelada, combate a incêndio e fluidos de processo em aço carbono e inox.
+            </p>
+            <a
+              href="https://wa.me/5549999325450?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20t%C3%A9cnico%20para%20Tubula%C3%A7%C3%B5es%20Industriais%20com%20a%20SP7%20Industrial."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="service-card__cta"
+            >
+              <span>Cotar este serviço</span>
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <div class="service-card__icon">
+                <i data-lucide="flame"></i>
+              </div>
+              <span class="service-card__num">04</span>
+            </div>
+            <h3 class="service-card__title">Caldeiraria e Estruturas Metálicas</h3>
+            <p class="service-card__desc">
+              Fabricação e montagem de mezaninos, passarelas técnicas, suportes estruturais, dutos, silos e peças metálicas sob medida.
+            </p>
+            <a
+              href="https://wa.me/5549999325450?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20t%C3%A9cnico%20para%20Caldeiraria%20e%20Estruturas%20Met%C3%A1licas%20com%20a%20SP7%20Industrial."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="service-card__cta"
+            >
+              <span>Cotar este serviço</span>
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <div class="service-card__icon">
+                <i data-lucide="cpu"></i>
+              </div>
+              <span class="service-card__num">05</span>
+            </div>
+            <h3 class="service-card__title">Montagem Eletromecânica</h3>
+            <p class="service-card__desc">
+              Integração mecânica e elétrica de equipamentos industriais, painéis, acionamentos e sistemas automatizados com precisão de engenharia.
+            </p>
+            <a
+              href="https://wa.me/5549999325450?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20t%C3%A9cnico%20para%20Montagem%20Eletromec%C3%A2nica%20com%20a%20SP7%20Industrial."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="service-card__cta"
+            >
+              <span>Cotar este serviço</span>
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <div class="service-card__icon">
+                <i data-lucide="shield-alert"></i>
+              </div>
+              <span class="service-card__num">06</span>
+            </div>
+            <h3 class="service-card__title">Adequação às Normas (NR-10, NR-12, NR-13)</h3>
+            <p class="service-card__desc">
+              Implantação de proteções mecânicas, intertravamentos de segurança e adequações técnicas completas para aprovação em auditorias.
+            </p>
+            <a
+              href="https://wa.me/5549999325450?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20t%C3%A9cnico%20para%20Adequa%C3%A7%C3%A3o%20%C3%A0s%20Normas%20NR-10%2C%20NR-12%20e%20NR-13%20com%20a%20SP7%20Industrial."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="service-card__cta"
+            >
+              <span>Cotar este serviço</span>
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. POR QUE ESCOLHER A SP7 INDUSTRIAL? (DIFERENCIAIS)
+    ========================================================== -->
+    <section class="section section--white" id="diferenciais">
+      <div class="container diff-layout">
+        <div class="diff-content reveal">
+          <span class="eyebrow">Diferenciais &amp; Homologação</span>
+          <h2 class="section-title">Por que indústrias exigentes homologam a SP7 Industrial?</h2>
+          <p class="section-desc">
+            Sabemos que na operação industrial cada hora parada representa prejuízo direto. Nossa estrutura técnica é preparada para cumprir cronogramas rígidos, padrões de auditoria e exigências de segurança sem surpresas.
+          </p>
+
+          <div class="diff-list">
+            <div class="diff-item">
+              <div class="diff-item__icon">
+                <i data-lucide="shield-check"></i>
+              </div>
+              <div>
+                <h3 class="diff-item__title">Segurança em Primeiro Lugar</h3>
+                <p class="diff-item__text">
+                  Equipe 100% treinada, documentada e certificada nas normas regulamentadoras (NR-10, NR-12, NR-13, NR-18 e NR-35), pronta para integração imediata em plantas industriais.
+                </p>
+              </div>
+            </div>
+
+            <div class="diff-item">
+              <div class="diff-item__icon">
+                <i data-lucide="map-pin"></i>
+              </div>
+              <div>
+                <h3 class="diff-item__title">Agilidade Operacional</h3>
+                <p class="diff-item__text">
+                  Base estratégica em Lages - SC para mobilização rápida na Serra Catarinense e capacidade logística para atender projetos em todo o Sul do Brasil.
+                </p>
+              </div>
+            </div>
+
+            <div class="diff-item">
+              <div class="diff-item__icon">
+                <i data-lucide="clock-4"></i>
+              </div>
+              <div>
+                <h3 class="diff-item__title">Foco em Produtividade</h3>
+                <p class="diff-item__text">
+                  Execução limpa, organizada e estritamente dentro do cronograma acordado, minimizando interferências e evitando prejuízos com paradas não planejadas de linha.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="diff-cta">
+            <a href="#contato" class="btn btn--dark">
+              <span>Falar com a Engenharia</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="diff-visual reveal">
+          <div class="diff-image-wrap">
+            <img
+              src="images/diferenciais-soldagem.jpg"
+              alt="Soldador executando trabalho técnico de precisão em estrutura metálica industrial"
+              loading="lazy"
+            />
+            <div class="diff-floating-card">
+              <div class="diff-floating-card__icon">
+                <i data-lucide="check-circle-2"></i>
+              </div>
+              <div>
+                <strong>Garantia Técnica SP7</strong>
+                <span>Documentação completa, ART quando aplicável e rigoroso controle de qualidade em campo.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. SETORES ATENDIDOS & PORTFÓLIO VISUAL
+    ========================================================== -->
+    <section class="section section--dark" id="obras">
+      <div class="container">
+        <div class="section-header section-header--dark">
+          <span class="eyebrow eyebrow--amber">Experiência Multissetorial</span>
+          <h2 class="section-title section-title--light">Setores Atendidos &amp; Obras Recentes</h2>
+          <p class="section-desc section-desc--light">
+            Atuamos em plantas de grande e médio porte com soluções adaptadas às exigências sanitárias, mecânicas e de segurança de cada segmento.
+          </p>
+        </div>
+
+        <!-- Badges de Setores -->
+        <div class="sectors-bar" role="list" aria-label="Setores industriais atendidos">
+          <div class="sector-badge" role="listitem">
+            <i data-lucide="trees"></i>
+            <span>Madeireiro e Papel/Celulose</span>
+          </div>
+          <div class="sector-badge" role="listitem">
+            <i data-lucide="wheat"></i>
+            <span>Agroindústria e Alimentos</span>
+          </div>
+          <div class="sector-badge" role="listitem">
+            <i data-lucide="cog"></i>
+            <span>Metalmecânico</span>
+          </div>
+          <div class="sector-badge" role="listitem">
+            <i data-lucide="warehouse"></i>
+            <span>Logística e Armazenagem</span>
+          </div>
+        </div>
+
+        <!-- Galeria de 3 Cards de Obras -->
+        <div class="portfolio-grid">
+          <article class="portfolio-card reveal">
+            <div class="portfolio-card__media">
+              <img
+                src="images/obra-tubulacoes.jpg"
+                alt="Montagem de linha industrial e tubulações de processo"
+                loading="lazy"
+              />
+              <span class="portfolio-card__tag">Tubulações &amp; Processo</span>
+            </div>
+            <div class="portfolio-card__body">
+              <span class="portfolio-card__meta">Lages - SC &bull; Espaço para foto real</span>
+              <h3 class="portfolio-card__title">Rede de Vapor e Ar Comprimido</h3>
+              <p class="portfolio-card__desc">
+                Fabricação e montagem de linha aérea em aço carbono com isolamento térmico, válvulas de controle e teste hidrostático certificado.
+              </p>
+            </div>
+          </article>
+
+          <article class="portfolio-card reveal">
+            <div class="portfolio-card__media">
+              <img
+                src="images/obra-caldeiraria.jpg"
+                alt="Estrutura metálica e caldeiraria pesada em galpão industrial"
+                loading="lazy"
+              />
+              <span class="portfolio-card__tag">Caldeiraria &amp; Estruturas</span>
+            </div>
+            <div class="portfolio-card__body">
+              <span class="portfolio-card__meta">Serra Catarinense &bull; Espaço para foto real</span>
+              <h3 class="portfolio-card__title">Mezanino Técnico e Passarelas NR-12</h3>
+              <p class="portfolio-card__desc">
+                Projeto executivo, caldeiraria e instalação de plataforma operacional de acesso com guarda-corpo normatizado e piso antiderrapante.
+              </p>
+            </div>
+          </article>
+
+          <article class="portfolio-card reveal">
+            <div class="portfolio-card__media">
+              <img
+                src="images/obra-eletromecanica.jpg"
+                alt="Montagem eletromecânica de equipamentos industriais"
+                loading="lazy"
+              />
+              <span class="portfolio-card__tag">Montagem Eletromecânica</span>
+            </div>
+            <div class="portfolio-card__body">
+              <span class="portfolio-card__meta">Sul do Brasil &bull; Espaço para foto real</span>
+              <h3 class="portfolio-card__title">Instalação de Linha de Produção</h3>
+              <p class="portfolio-card__desc">
+                Posicionamento, alinhamento mecânico, interligação elétrica e comissionamento completo durante parada programada de fábrica.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. CONTATO & SOLICITAÇÃO DE COTAÇÃO
+    ========================================================== -->
+    <section class="section section--light" id="contato">
+      <div class="container contact-layout">
+        <!-- Coluna Esquerda: Informações -->
+        <div class="contact-info reveal">
+          <span class="eyebrow">Atendimento Comercial &amp; Técnico</span>
+          <h2 class="section-title">Solicite uma Cotação Técnica para sua Planta</h2>
+          <p class="section-desc">
+            Preencha o formulário ao lado ou fale diretamente com nossa equipe comercial pelo WhatsApp. Retornamos com agilidade para levantamento de escopo e visita técnica.
+          </p>
+
+          <div class="contact-cards">
+            <a
+              href="https://wa.me/5549999325450?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20t%C3%A9cnico%20com%20a%20SP7%20Industrial."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-card contact-card--whatsapp"
+            >
+              <div class="contact-card__icon contact-card__icon--wa">
+                <svg class="wa-icon wa-icon--lg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.91-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.89-9.9 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-card__label">WhatsApp Comercial</span>
+                <strong class="contact-card__value">(49) 99932-5450</strong>
+              </div>
+            </a>
+
+            <a href="mailto:contato@sp7industrial.com" class="contact-card">
+              <div class="contact-card__icon">
+                <i data-lucide="mail"></i>
+              </div>
+              <div>
+                <span class="contact-card__label">E-mail Corporativo</span>
+                <strong class="contact-card__value">contato@sp7industrial.com</strong>
+              </div>
+            </a>
+
+            <div class="contact-card">
+              <div class="contact-card__icon">
+                <i data-lucide="map-pin"></i>
+              </div>
+              <div>
+                <span class="contact-card__label">Sede &amp; Abrangência</span>
+                <strong class="contact-card__value">Lages - Santa Catarina</strong>
+                <span class="contact-card__sub">Atendimento na Serra Catarinense e todo o Sul do Brasil</span>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card__icon">
+                <i data-lucide="clock"></i>
+              </div>
+              <div>
+                <span class="contact-card__label">Horário de Atendimento</span>
+                <strong class="contact-card__value">Segunda a Sexta: 07:30 às 17:30</strong>
+                <span class="contact-card__sub">Suporte programado para paradas industriais</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Formulário de Cotação -->
+        <div class="quote-box reveal">
+          <div class="quote-box__header">
+            <h3 class="quote-box__title">Solicitar Cotação</h3>
+            <p class="quote-box__subtitle">Ao enviar, seus dados serão formatados e direcionados ao nosso WhatsApp comercial.</p>
+          </div>
+
+          <form id="quoteForm" class="quote-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">Nome Completo *</label>
+                <input type="text" id="nome" name="nome" placeholder="Ex.: Carlos Eduardo Silva" required />
+              </div>
+
+              <div class="form-group">
+                <label for="empresa">Empresa / Indústria *</label>
+                <input type="text" id="empresa" name="empresa" placeholder="Ex.: Madeireira Serra Sul Ltda." required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="telefone">Telefone / WhatsApp *</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(49) 99999-9999" required />
+              </div>
+
+              <div class="form-group">
+                <label for="servico">Serviço Desejado *</label>
+                <select id="servico" name="servico" required>
+                  <option value="" disabled selected>Selecione uma opção</option>
+                  <option value="Instalações Industriais">Instalações Industriais</option>
+                  <option value="Manutenção Preventiva e Corretiva">Manutenção Preventiva e Corretiva</option>
+                  <option value="Tubulações Industriais">Tubulações Industriais</option>
+                  <option value="Caldeiraria e Estruturas Metálicas">Caldeiraria e Estruturas Metálicas</option>
+                  <option value="Montagem Eletromecânica">Montagem Eletromecânica</option>
+                  <option value="Adequação às Normas (NR-10, NR-12, NR-13)">Adequação às Normas (NR-10, NR-12, NR-13)</option>
+                  <option value="Outro Projeto Industrial">Outro Projeto Industrial</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="descricao">Descrição da Necessidade *</label>
+              <textarea
+                id="descricao"
+                name="descricao"
+                rows="4"
+                placeholder="Descreva brevemente o escopo, equipamento, prazo desejado ou necessidade de visita técnica..."
+                required
+              ></textarea>
+            </div>
+
+            <p class="form-feedback" id="formFeedback" role="alert" aria-live="polite"></p>
+
+            <button type="submit" class="btn btn--primary btn--lg btn--full">
+              <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.91-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.89-9.9 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+              </svg>
+              <span>Enviar Cotação pelo WhatsApp</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       8. FOOTER CORPORATIVO
+  ========================================================== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#inicio" class="brand brand--light" aria-label="SP7 Industrial">
+          <span class="brand__icon" aria-hidden="true">
+            <i data-lucide="cog"></i>
+          </span>
+          <span class="brand__text">
+            <span class="brand__title">SP7</span>
+            <span class="brand__subtitle">INDUSTRIAL</span>
+          </span>
+        </a>
+        <p class="footer__about">
+          Engenharia, montagem eletromecânica, tubulações, caldeiraria e manutenção industrial de alta performance em Lages - SC e todo o Sul do Brasil.
+        </p>
+        <div class="footer__legal">
+          <p><strong>SPA Instalações Industriais Ltda.</strong></p>
+          <p>CNPJ: 28.882.497/0001-38</p>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Navegação</h3>
+        <ul class="footer__links">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#servicos">Serviços Especializados</a></li>
+          <li><a href="#diferenciais">Diferenciais &amp; NRs</a></li>
+          <li><a href="#obras">Setores &amp; Obras</a></li>
+          <li><a href="#contato">Solicitar Cotação</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Contato Direto</h3>
+        <ul class="footer__contact-list">
+          <li>
+            <a
+              href="https://wa.me/5549999325450?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20t%C3%A9cnico%20com%20a%20SP7%20Industrial."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer__wa-link"
+            >
+              <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.91-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.89-9.9 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+              </svg>
+              <span>(49) 99932-5450</span>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:contato@sp7industrial.com">
+              <i data-lucide="mail"></i>
+              <span>contato@sp7industrial.com</span>
+            </a>
+          </li>
+          <li>
+            <span class="footer__loc">
+              <i data-lucide="map-pin"></i>
+              <span>Lages - SC &bull; Serra Catarinense e Sul do Brasil</span>
+            </span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span id="currentYear"></span> SP7 Industrial &mdash; SPA Instalações Industriais Ltda. Todos os direitos reservados.</p>
+        <p class="footer__credits">Desenvolvido com foco em performance B2B industrial.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante do WhatsApp -->
+  <a
+    href="https://wa.me/5549999325450?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20t%C3%A9cnico%20com%20a%20SP7%20Industrial."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Falar com a SP7 Industrial no WhatsApp"
+    title="Solicitar cotação no WhatsApp"
+  >
+    <svg class="wa-icon wa-icon--float" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.91-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.89-9.9 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+    </svg>
+    <span class="whatsapp-float__tooltip">Cotação via WhatsApp</span>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
